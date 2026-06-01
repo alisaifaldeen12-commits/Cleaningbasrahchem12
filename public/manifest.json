@@ -1,0 +1,18 @@
+{
+  "name": "منصة علوم التجميل - البصرة",
+  "short_name": "علوم التجميل",
+  "description": "منصة كيميائية تعليمية تفاعلية لتركيب مستحضرات التجميل والعناية بالشعر والبشرة تابعة للهيئة العامة للمهندسين الكيميائيين بالبصرة",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#042414",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 256x256 384x384 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
